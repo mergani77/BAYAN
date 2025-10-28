@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بيان</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <script type="module" src="index.tsx"></script>
+  <style>
+    :root {
+      --primary-bg: #fdf6e3;
+      --secondary-bg: #fff;
+      --text-color: #584B42;
+      --accent-color: #00755E;
+      --border-color: #e0d8c7;
+      --font-body: 'Cairo', sans-serif;
+      --font-quran: 'Amiri', serif;
+    }
+    html[lang="en"] {
+        --font-body: 'Cairo', sans-serif; /* Using Cairo for both for consistency, can be changed */
+        --font-quran: 'Amiri', serif;
+    }
+    body {
+      font-family: var(--font-body);
+      background-color: var(--primary-bg);
+      color: var(--text-color);
+      margin: 0;
+      padding: 1rem;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      line-height: 1.8;
+    }
+    #root {
+      width: 100%;
+      max-width: 800px;
+    }
+    * {
+      box-sizing: border-box;
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.26.0",
+    "jspdf": "https://esm.sh/jspdf@2.5.1",
+    "html2canvas": "https://esm.sh/html2canvas@1.4.1"
+  }
+}
+</script>
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>

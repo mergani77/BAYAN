@@ -1,0 +1,7 @@
+{
+  "description": "Bayan: An interactive app for memorizing the Quran, Hadith, and Fiqh with a virtual Sheikh. تطبيق بيان لتحفيظ القرآن الكريم والحديث والفقه مع شيخ افتراضي.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "name": "Bayan"
+}
